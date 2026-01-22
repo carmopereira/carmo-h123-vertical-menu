@@ -1,5 +1,6 @@
 === Carmo H123 Vertical Menu ===
-Contributors:      The WordPress Contributors
+Contributors:      carmopereira
+Donate link:       https://ko-fi.com/carmopereira
 Tags:              block
 Tested up to:      6.7
 Stable tag:        0.1.0
